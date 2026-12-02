@@ -1,0 +1,9 @@
+BountyHype for Minecraft 26.3 (Fabric)
+
+Needs: Java 25, Fabric Loader 0.19.5+, Fabric API 0.165.0+26.3 (or a newer 26.3 build)
+
+Easiest: upload this project to GitHub - the included workflow builds the jar for you (Actions tab).
+Or locally: install Java 25 + Gradle 9.6, then run:  gradle build
+Jar: build/libs/bountyhype-2.0.0.jar  (not the -sources one)
+
+legacy-1.21.10/ holds the previous 1.21.10 version of the source (rename .txt to .java) if you ever need it.
